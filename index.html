@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Game</title>
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+    <!--Hier kommt der Code für zeichnen und input-->
+</head>
+
+<body style="margin:0;overflow:hidden;background:url('/static/SgBg.png') 
+            no-repeat center center;
+            background-size:cover;
+            filter: brightness(100%)">
+    <input id="playerName" type="text" placeholder="Dein Name" style="position:absolute; top:40%; left:50%; transform:translate(-50%, -50%); font-size:20px; z-index:10;">    
+    <canvas id="game"></canvas>
+    <script src="/static/game.js"></script>
+</body>
+</html>
+
